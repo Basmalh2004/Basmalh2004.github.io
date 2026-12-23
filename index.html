@@ -297,9 +297,9 @@ footer {
       <h1>Basmala<br><span class="last">Nassar</span></h1>
       <p class="thesis">I work on every layer between a C program and the chip it runs on, and I debug down to whichever layer the bug is in.</p>
       <ul class="facts">
-        <li><strong>B.Sc. Computer Engineering</strong>, Technion</li>
+        <li><strong>B.Sc. Computer and Software Engineering</strong>, Technion</li>
         <li>Graduating <strong>October 2028</strong></li>
-        <li>Open to <strong>software and hardware</strong> student roles, 2&ndash;4 days a week</li>
+        <li>Open to <strong>software and hardware</strong> student roles, 3 days a week, full time in semester breaks</li>
         <li>Haifa / Tel Aviv</li>
       </ul>
       <div class="actions">
@@ -357,7 +357,7 @@ footer {
     <section class="layer" id="microarch">
       <p class="eyebrow">Layer &middot; microarchitecture</p>
       <h2>Simulating how a CPU spends its cycles</h2>
-      <p class="lede">Each simulator was graded against a hidden test suite. I wrote Python tooling that generated inputs, diffed against reference traces and summarised hundreds of cases per run.</p>
+      <p class="lede">Each simulator passed the course and student-shared test suites, run locally. I wrote Python tooling that generated inputs, diffed against reference traces and summarised hundreds of cases per run.</p>
 
       <div class="minis">
         <article class="project">
@@ -392,10 +392,10 @@ footer {
           <p class="meta">VLSI project &middot; team of two &middot; Technion VLSI Lab &middot; 2026/27, in progress</p>
           <p>A configurable accelerator IP for neural-network convolution layers. Input pixels and weights move through a grid of multiply-accumulate units in a diagonal wave, so each value fetched from memory is used many times.</p>
           <ul>
-            <li>Split the core into units (caches, memory port, array, merge and quantize, pooling) and designed a state machine for each, plus the controller that runs loading and computing in parallel.</li>
-            <li>Wrote a cycle-by-cycle Python model of those state machines to measure array utilization before writing RTL, then used it to find and remove the stalls.</li>
+            <li>Architecture and design by the two of us, from scratch: a 512-element systolic array for YOLOv3-Tiny with DMA streaming. It follows a published FPGA design whose host link is PCIe and whose data sits in DDR3 memory; our IP has an AMBA APB register file in place of PCIe.</li>
+            <li>The RTL was implemented by AI coding agents from a written specification and decision log, then verified: 468 of 468 top-level tests, clean lint, and cycle-by-cycle lockstep checks against a frozen reference.</li>
           </ul>
-          <span class="result">1&times;1 layer utilization: 40.7% &rarr; 95.8% after the fixes the model found</span>
+          <span class="result">Array utilization in RTL simulation: 18.3% &rarr; 98.4% across the design upgrades</span>
         </div>
         <figure>
           <svg class="array" viewBox="0 0 190 190" role="img" aria-labelledby="arr-t">
@@ -435,15 +435,15 @@ footer {
           <dt>Degree</dt>
           <dd>B.Sc. Computer and Software Engineering, Technion, Nov 2023 &ndash; Oct 2028 (expected). GPA 81.6.</dd>
           <dt>Coursework</dt>
-          <dd>Data structures &amp; algorithms, operating systems, computer architecture, computer networks, software systems, correctness guarantees for software (SMT, abstract interpretation), binary translation &amp; optimization.</dd>
+          <dd>Operating systems, computer architecture, computer networks, software systems, correctness guarantees for software (SMT, abstract interpretation), binary translation &amp; optimization.</dd>
           <dt>Teaching</dt>
-          <dd>Private physics tutor since 2023. Mentor in the Technion Equal Opportunities Program.</dd>
+          <dd>Private physics tutor for 3 months before the degree. Mentor in the Technion Equal Opportunities Program (2025).</dd>
         </dl>
         <dl>
           <dt>Languages</dt>
           <dd>C, C++, Python (NumPy, Matplotlib), SystemVerilog, MATLAB</dd>
           <dt>Tools</dt>
-          <dd>Git, GCC/Make, GDB, Valgrind, Intel Pin, ModelSim, Quartus, Vivado, Linux</dd>
+          <dd>Git, GCC/Make, GDB, Valgrind, Intel Pin, ModelSim, Quartus, Linux</dd>
           <dt>Spoken</dt>
           <dd>Arabic (native), Hebrew (fluent), English (fluent)</dd>
         </dl>
